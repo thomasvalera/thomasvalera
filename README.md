@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Tom. Making app building stupidly simple." width="100%">
+<img src="banner-tom-2026-12.png" alt="Tom. Making app building stupidly simple." width="100%">
 
 ### Hey, I'm Tom 🍞
 
